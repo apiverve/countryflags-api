@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/countryflags?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [country] (required) - The 2 letter ISO Country Code (e.g. ZW) [minLength: 2, maxLength: 2]
+/// * [country] (required) - The country: a 2 or 3 letter ISO code (e.g. ZW or ZWE; UK is read as GB) or an English name (e.g. Zimbabwe) [minLength: 2, maxLength: 60]
 /// * [format] - The format of the flag image. Optional; defaults to png.
 /// * [shape] - The shape of the flag image: rectangle (official proportions), square (1:1 icon) or circle (round 1:1 icon). Optional; defaults to rectangle.
 class CountryflagsClient {
@@ -59,7 +59,7 @@ class CountryflagsClient {
 
   /// Validation rules for parameters.
   static final Map<String, ValidationRule> _validationRules = <String, ValidationRule>{
-    'country': ValidationRule(type: 'string', required: true, minLength: 2, maxLength: 2),
+    'country': ValidationRule(type: 'string', required: true, minLength: 2, maxLength: 60),
     'format': ValidationRule(type: 'string', required: false),
     'shape': ValidationRule(type: 'string', required: false),
   };
