@@ -11,7 +11,7 @@ namespace APIVerve.API.CountryFlags
     public class CountryFlagsQueryOptions
     {
         /// <summary>
-        /// The 2 letter ISO Country Code (e.g. ZW)
+        /// The country: a 2 or 3 letter ISO code (e.g. ZW or ZWE; UK is read as GB) or an English name (e.g. Zimbabwe)
         /// </summary>
         [JsonProperty("country")]
         public string Country { get; set; }
