@@ -10,7 +10,7 @@ if os.path.exists(requirements_file):
 
 setup(
     name='apiverve_countryflags',
-    version='1.2.7',
+    version='1.2.8',
     packages=find_packages(),
     include_package_data=True,
     install_requires=install_requires,
