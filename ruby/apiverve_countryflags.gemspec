@@ -2,7 +2,7 @@
 
 Gem::Specification.new do |spec|
   spec.name          = "apiverve_countryflags"
-  spec.version       = "1.2.8"
+  spec.version       = "1.2.9"
   spec.authors       = ["APIVerve"]
   spec.email         = ["hello@apiverve.com"]
 
